@@ -1,3 +1,7 @@
+![Ada: A 2024 experiment in global workspace and higher-order thought](.github/banner.svg)
+
+> **Archived.** A December 2024 experiment, kept as it was.
+
 <p align="center">
   <img src="https://github.com/gondwanagenesis/Ada/blob/main/ADA%20Logo.jpg?raw=true" alt="ADA Logo" width="300" height="300">
 </p>
